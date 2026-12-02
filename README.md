@@ -14,6 +14,10 @@ npm run dev                  # http://localhost:3000
 
 Senza `RESEND_API_KEY` in sviluppo il preventivo viene solo stampato nel terminale (in produzione restituisce un errore chiaro).
 
+## Sito privato (password)
+
+Con la variabile `SITE_PASSWORD` impostata l'intero sito (pagine, API, immagini, modello 3D) è accessibile solo dopo aver inserito la password nella pagina `/accesso`. L'accesso resta valido 30 giorni su quel browser (cookie firmato); cambiando la password tutti devono reinserirla. Per uscire: `/api/accesso`. Per andare online pubblicamente basta rimuovere la variabile (su Vercel: rimuovila e rifai il deploy). Mentre è privato il sito invia anche `X-Robots-Tag: noindex`.
+
 ## Cosa sostituire
 
 | Cosa | Dove |

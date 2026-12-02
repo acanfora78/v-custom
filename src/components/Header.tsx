@@ -11,6 +11,9 @@ export function Header() {
   const [openOn, setOpenOn] = useState<string | null>(null);
   const open = openOn === pathname;
 
+  // nella pagina di accesso (sito privato) niente navigazione
+  if (pathname === "/accesso") return null;
+
   return (
     <header className="fixed inset-x-0 top-0 z-50">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6">
